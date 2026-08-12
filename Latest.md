@@ -1,25 +1,17 @@
 # Latest Autobuilds
 
-[linux64-nonfree-7.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n7.1.5-9-gb9a218bc1e-linux64-nonfree-7.1.tar.xz)
+[linux64-gpl-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-n8.1.2-34-g9b6c8969e0-linux64-gpl-8.1.tar.xz)
 
-[linux64-nonfree-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n8.1.2-29-g703dcc25b9-linux64-nonfree-8.1.tar.xz)
+[linux64-gpl](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-N-126104-g799cf2bc16-linux64-gpl.tar.xz)
 
-[linux64-nonfree-shared-7.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n7.1.5-9-gb9a218bc1e-linux64-nonfree-shared-7.1.tar.xz)
+[linux64-nonfree-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-n8.1.2-34-g9b6c8969e0-linux64-nonfree-8.1.tar.xz)
 
-[linux64-nonfree-shared-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n8.1.2-29-g703dcc25b9-linux64-nonfree-shared-8.1.tar.xz)
+[linux64-nonfree](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-N-126104-g799cf2bc16-linux64-nonfree.tar.xz)
 
-[linux64-nonfree-shared](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-N-125708-gccc57378b3-linux64-nonfree-shared.tar.xz)
+[win64-gpl-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-gpl-8.1.zip)
 
-[linux64-nonfree](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-N-125708-gccc57378b3-linux64-nonfree.tar.xz)
+[win64-gpl](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-N-126104-g799cf2bc16-win64-gpl.zip)
 
-[win64-nonfree-7.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n7.1.5-9-gb9a218bc1e-win64-nonfree-7.1.zip)
+[win64-nonfree-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-n8.1.2-34-g9b6c8969e0-win64-nonfree-8.1.zip)
 
-[win64-nonfree-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n8.1.2-29-g703dcc25b9-win64-nonfree-8.1.zip)
-
-[win64-nonfree-shared-7.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n7.1.5-9-gb9a218bc1e-win64-nonfree-shared-7.1.zip)
-
-[win64-nonfree-shared-8.1](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-n8.1.2-29-g703dcc25b9-win64-nonfree-shared-8.1.zip)
-
-[win64-nonfree-shared](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-N-125708-gccc57378b3-win64-nonfree-shared.zip)
-
-[win64-nonfree](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-07-21-16-11/ffmpeg-N-125708-gccc57378b3-win64-nonfree.zip)
+[win64-nonfree](https://github.com/ahdiua/FFmpeg-Builds/releases/download/autobuild-2026-08-12-19-10/ffmpeg-N-126104-g799cf2bc16-win64-nonfree.zip)
